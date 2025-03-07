@@ -1,0 +1,2 @@
+Welcome to the Arceae wiki!
+Arceae is a Game where it's about A Music, Japanese Music's Specially Those format with High pitch voice, Girls voice or Man voice, Anything. But Using mods Or script on these types of Games are making your experiences with it are not Included to the Violation of Developer's. we do not Have the Right to Give your saved account back, It's on your own Risk! 
